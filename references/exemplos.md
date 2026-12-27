@@ -107,3 +107,56 @@ O que este exemplo mostra: cada achado tem nome, trecho exato e correção em um
 > Não encontrei padrões relevantes. O texto tem fatos, datas, uma decisão explicada e a voz do autor ("a gente", "pra", "às 3 da manhã"). Os dois-pontos introduzem uma explicação real, não uma revelação.
 
 O que este exemplo mostra: "pra", "a gente" e o humor seco são sinais de voz, não de problema. A skill não força mudanças para justificar a própria existência.
+
+## Editar: aviso de atendimento
+
+**Pedido:** “Encurte para o site. Só o texto.”
+
+**Entrada:**
+
+> Para fins de retirada do cartão, é necessária a apresentação do protocolo. Caso a retirada seja feita por outra pessoa, é necessária também a apresentação de autorização assinada. O tempo máximo de espera na fila é de 30 minutos. A emissão do cartão leva, em média, quatro dias úteis.
+
+**Saída:**
+
+> Para retirar o cartão, apresente o protocolo. Se outra pessoa for buscá-lo, ela também precisa apresentar autorização assinada. A espera na fila é de até 30 minutos. A emissão do cartão leva, em média, quatro dias úteis.
+
+“Também” mantém a segunda exigência ligada à primeira. A média de emissão não virou promessa de entrega.
+
+## Detectar: manchete de pesquisa
+
+**Pedido:** “Aponte o que a manchete exagera. Não reescreva.”
+
+**Entrada:**
+
+> Ciclovias reduzem atrasos na cidade
+>
+> Entre os funcionários ouvidos em duas fábricas, morar perto de uma ciclovia estava associado a menos atrasos. O levantamento não investigou a causa.
+
+**Saída:**
+
+> ### Padrões encontrados
+>
+> - **Causa sem apoio no corpo:** “reduzem” atribui o resultado às ciclovias. Limite a manchete à associação relatada entre morar perto de uma ciclovia e registrar menos atrasos.
+> - **Generalização:** “na cidade” sugere um resultado municipal. Identifique o grupo que o texto menciona: os funcionários ouvidos em duas fábricas.
+
+O diagnóstico compara duas partes do original. Não depende de apuração externa.
+
+## Editar: correção pedida e sugestão opcional
+
+**Pedido:** “Corrija os erros de digitação. Se achar que dá para melhorar o ritmo, sugira, mas não aplique.”
+
+**Entrada:**
+
+> Ô, se choveu. Choveu tanto que eu desisti de esperar o ôniubs e fui andando e cheguei ensopada.
+
+**Saída:**
+
+> Ô, se choveu. Choveu tanto que eu desisti de esperar o ônibus e fui andando e cheguei ensopada.
+>
+> ### O que mudou
+>
+> Corrigi “ôniubs” para “ônibus”.
+>
+> Sugestão de ritmo: se quiser dar mais peso ao desfecho, ponha um ponto depois de “andando” e termine com “E cheguei ensopada.”
+
+A sugestão não entrou no texto. A retomada de “choveu” faz parte da fala.

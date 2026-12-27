@@ -28,7 +28,26 @@ Consulta da obra no acervo: [PesquisaObraForm.jsp](https://www.dominiopublico.go
 
 ## Fontes modernas
 
-Fichas de fontes abertas brasileiras (2019–2025 e guias públicos), consultadas em 15 de novembro de 2026. Sínteses e exemplos próprios; não há reprodução integral. Índice em [references/fontes-modernas/README.md](references/fontes-modernas/README.md). Três fichas de livro usam apenas a página da editora ou do autor.
+O [índice por dúvida de edição](references/fontes-modernas/README.md) leva a 19 fichas brasileiras. As sínteses, as decisões de edição e os exemplos novos são próprios. A licença MIT da skill não se estende aos originais.
+
+### Originais de acesso público consultados em 27 de dezembro de 2026
+
+Oito textos integrais, sem login ou assinatura na consulta. As fichas indicam a passagem usada, a data e a origem da informação sobre direitos. Só os três itens marcados **CC BY 4.0** têm licença aberta de reutilização identificada nesta rodada. Acesso gratuito não implica autorização para adaptar, redistribuir ou usar comercialmente.
+
+| Autoria e original | Publicação | Reutilização indicada | Ficha |
+| --- | --- | --- | --- |
+| Grupo SciELO Acessibilidade, [Acessibilidade no Programa SciELO: estado atual e perspectivas futuras – Parte 2](https://blog.scielo.org/blog/2024/11/14/acessibilidade-no-programa-scielo-pt-2/) | 2024 | CC BY 4.0 | [ficha](references/fontes-modernas/scielo-titulos-e-navegacao.md) |
+| Anderson Dall Agnol, [Como inserir texto alternativo para imagens em blogs e redes sociais](https://cta.ifrs.edu.br/como-inserir-texto-alternativo-para-imagens-em-blogs-e-redes-sociais/) | 2022 | Rodapé: CC BY-NC-SA 4.0 para mídia | [ficha](references/fontes-modernas/ifrs-texto-alternativo.md) |
+| Estevão Zilioli, [Técnicas de narrativa e pesquisas eleitorais](https://educamidia.org.br/tecnicas-de-narrativa-e-pesquisas-eleitorais/) | 2021 | CC BY 4.0 | [ficha](references/fontes-modernas/zilioli-titulos-de-pesquisa.md) |
+| Adriano Belisario e Anicely Santos, [Correlação não é causalidade, mas o que é então?](https://escoladedados.org/tutoriais/correlacao-nao-e-causalidade-mas-o-que-e-entao/) | 2021 | CC BY 4.0 | [ficha](references/fontes-modernas/escola-de-dados-correlacao.md) |
+| Estêvão Kopschitz Xavier Bastos e Caio Rodrigues Gomes Leite, [Boletim de expectativas – dezembro de 2026](https://www.ipea.gov.br/cartadeconjuntura/wp-content/uploads/2026/12/261217_cc_73_nota_11_boletim_de_expectativas.pdf) | 2026 | PDF: crédito obrigatório; vedada reprodução comercial | [ficha](references/fontes-modernas/ipea-revisao-de-projecoes.md) |
+| Portal Gov.br, [Campos do Questionário de Serviços](https://www.gov.br/pt-br/guia-de-edicao-de-servicos-do-gov.br/como-cadastrar-e-alterar-servicos/campos-do-questionario-de-servicos) | 2019 (atual. 2024) | CC BY-ND 3.0 | [ficha](references/fontes-modernas/govbr-etapas-e-prazos.md) |
+| Equipe Núcleo, [Política de correções](https://nucleo.jor.br/politica-de-correcoes/) | 2024 | Sem licença aberta específica identificada | [ficha](references/fontes-modernas/nucleo-notas-de-correcao.md) |
+| Rodrigo Ghedin, [Este texto foi revisado pela IA](https://manualdousuario.net/revisao-texto-ia/) | 2026 | CC BY-NC-SA 4.0 | [ficha](references/fontes-modernas/ghedin-revisao-e-voz.md) |
+
+### Consultas de 15 de novembro de 2026
+
+Onze fichas de artigos, guias e livros. Três delas usam apenas a página da editora ou do autor. Veja os limites de cada consulta na ficha.
 
 | Obra / artigo | Veículo / instituição | Ano | Wayback (quando houver) | Ficha |
 | --- | --- | --- | --- | --- |
