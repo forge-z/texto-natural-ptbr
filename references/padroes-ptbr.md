@@ -120,6 +120,8 @@ Nomeie apenas a fonte disponível. Se houver só “especialistas afirmam”, n�
 
 Nomeie a relação que o original já dá. Se o original não diz o cargo nem o tipo de vínculo, preserve a formulação vaga; não invente o papel.
 
+Em pesquisa, [associação](fontes-modernas/escola-de-dados-correlacao.md) pode descrever exatamente o achado. “Mais ruído esteve associado a mais faltas” não autoriza “o ruído causou mais faltas”. Confira também o verbo do título.
+
 ### 6. Preenchimento especulativo de lacunas
 
 **Sinais:** "informações são escassas", "mantém perfil discreto", "prefere preservar a vida pessoal", "provavelmente", "acredita-se que", "tudo indica que" usados para cobrir ausência de informação.
@@ -144,7 +146,7 @@ Ou remova a passagem quando a ausência não for relevante. O aviso que ensina a
 **Depois:**
 > O relato da suspensão é tradição religiosa, não explicação arqueológica. O texto não prova que o parque tenha contaminação.
 
-Preserve a ressalva quando ela muda o que se pode concluir. Corte o quadro ("deve ser tratado como", "por si só"). Não transforme "não prova" em "não há".
+Preserve a ressalva quando ela muda o que se pode concluir. Corte a moldura só se o alcance continuar igual. “Por si só” importa se o estudo é insuficiente isoladamente, mas ganha força em conjunto com outro. Não transforme “não prova” em “não há”.
 
 ### 8. Seção automática de desafios e futuro
 
@@ -408,7 +410,9 @@ Use passiva quando o agente for desconhecido, irrelevante ou deliberadamente omi
 **Depois:**
 > A medida pode afetar os custos.
 
-Preserve incerteza real. Não transforme hipótese em certeza.
+Preserve incerteza real. Não transforme hipótese em certeza. Em [projeções](fontes-modernas/ipea-revisao-de-projecoes.md), distinga a data da estimativa do período previsto. “Em abril, caiu a previsão de vendas para julho” não relata queda nas vendas.
+
+Em [serviços](fontes-modernas/govbr-etapas-e-prazos.md), confira o que cada prazo mede. “Cerca de” dá uma estimativa; “até” fixa um limite. A espera na fila não determina quando sai o documento.
 
 ### 27. Calques e anglicismos sem função
 
@@ -443,6 +447,8 @@ Repita nomes quando eles identificam a mesma coisa. Variação elegante pode cri
 > Ela notou a porta e o cadeado, e guardou os dois detalhes.
 
 Não proíba a palavra repetida. Corrija a sequência mecânica: junte frases, mude o sujeito quando ajudar ou comece pela ação. A frase que sobrar pode continuar começando com "Ela".
+
+Se o pedido for só de ortografia, preserve o ritmo. Uma [sugestão de estilo](fontes-modernas/ghedin-revisao-e-voz.md) não é uma correção ortográfica.
 
 ### 30. Regra de três forçada
 
@@ -501,7 +507,9 @@ Quebre a simetria somente onde o conteúdo pedir. Não crie erros, travessões o
 **Depois:**
 > O sistema ficou mais rápido e teve a proteção melhorada.
 
-Mantenha listas quando elas ajudam consulta, comparação, passos ou requisitos. Se o destino é Markdown, deixe `**negrito**`, headings e links como sintaxe. Se o destino é texto puro, email ou outro formato que mostra os sinais, troque pelo texto: "aprovada" sem asteriscos, o endereço uma vez.
+Mantenha listas quando elas ajudam consulta, comparação, passos ou requisitos. Uma [descrição de imagem](fontes-modernas/ifrs-texto-alternativo.md) não é decoração. Se estiver no escopo, confira se o conteúdo essencial continua disponível sem a imagem; não complete `alt=""` pelo nome do arquivo.
+
+Se o destino é Markdown, deixe `**negrito**`, headings e links como sintaxe. Se o destino é texto puro, email ou outro formato que mostra os sinais, troque pelo texto: "aprovada" sem asteriscos, o endereço uma vez.
 
 **Antes (texto puro):**
 > A mudança foi **aprovada** ontem. Detalhes em [https://exemplo.com/politica](https://exemplo.com/politica).
@@ -524,6 +532,8 @@ Mantenha listas quando elas ajudam consulta, comparação, passos ou requisitos.
 > ## Desempenho
 >
 > Quando a página demora, o usuário fecha a aba.
+
+Não apague o título que repete a [trilha de navegação](fontes-modernas/scielo-titulos-e-navegacao.md). A trilha situa a página no site; o título permite encontrar a seção.
 
 ### 36. Títulos em estilo importado
 
@@ -549,6 +559,8 @@ Respeite nomes próprios e convenções editoriais do projeto. Em documentação
 
 Preserve títulos expressivos quando eles servem à voz e ao gênero, como em crônicas ou campanhas. Em arquivos, confira as âncoras antes de renomear; mantenha o título se não puder preservar os links no escopo do pedido.
 
+Em [manchetes de pesquisa](fontes-modernas/zilioli-titulos-de-pesquisa.md), “dos entrevistados” delimita o número. Se o pedido for de neutralidade, distinga juízo (“só 30%”) de restrição (“só moradores responderam”).
+
 ### 37. Travessão como muleta de ritmo
 
 Use travessões quando funcionarem melhor que ponto, vírgula, dois-pontos ou parênteses. Preserve diálogo, apartes e ritmo demonstrados pelo autor, sem impor uma cota por tamanho de texto. Desde setembro de 2026, vários modelos evitam o travessão de propósito; a ausência dele não é sinal de texto limpo, e um acúmulo de vírgulas e pontos no lugar de qualquer aparte é o hábito que ficou. Não insira travessões para compensar.
@@ -564,6 +576,8 @@ Use travessões quando funcionarem melhor que ponto, vírgula, dois-pontos ou pa
 Fora de changelogs, release notes e guias de migração, descreva o sistema atual. Preserve contexto histórico quando ele explicar uma limitação, incompatibilidade ou decisão necessária ao leitor. Remova histórico sem função, sem deduzir implementação ou desempenho.
 
 O mesmo vale para narrar a montagem do documento ("compilei os dados", "marquei o que não consegui confirmar") ou explicar um layout evidente ("a tabela abaixo compara", "a seção está organizada por responsável"). Uma descrição isolada não basta para marcar um problema.
+
+[Notas de correção](fontes-modernas/nucleo-notas-de-correcao.md) publicadas para o leitor são conteúdo. Preserve o que mudou, a data, a hora e o motivo, quando informados. Não confunda a nota com um lembrete para o redator nem a transfira para `O que mudou`.
 
 **Antes:**
 > Esta função, que consulta itens em um mapa, foi adicionada para substituir a abordagem anterior, que percorria todos os itens.

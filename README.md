@@ -7,7 +7,7 @@ A edição começa pela entrega e respeita o pedido de tom, extensão e formato.
 Os exemplos mostram como reduzir excessos sem inventar fatos, apagar ressalvas
 ou transformar informação limitada em certeza.
 
-Versão atual da skill: **1.9.0** (campo `version` em [`SKILL.md`](SKILL.md)).
+Versão atual da skill: **1.10.0** (campo `version` em [`SKILL.md`](SKILL.md)).
 
 ## Estrutura do repositório
 
@@ -18,7 +18,7 @@ Versão atual da skill: **1.9.0** (campo `version` em [`SKILL.md`](SKILL.md)).
 | [`references/avaliacao.md`](references/avaliacao.md) | Checklist e regressões por modo |
 | [`references/exemplos.md`](references/exemplos.md) | Entradas e saídas de calibração |
 | [`references/livros/`](references/livros/) | Fichas do Domínio Público (consulta opcional; ver [`README`](references/livros/README.md)) |
-| [`references/fontes-modernas/`](references/fontes-modernas/) | Imprensa, guias, UX writing e livros recentes (consulta opcional; ver [`README`](references/fontes-modernas/README.md)) |
+| [`references/fontes-modernas/`](references/fontes-modernas/) | Imprensa, acessibilidade, dados, guias e livros recentes (consulta opcional; ver [`README`](references/fontes-modernas/README.md)) |
 | [`SOURCES.md`](SOURCES.md) | Atribuição e URLs das fontes |
 | [`CHANGELOG.md`](CHANGELOG.md) | Histórico de versões da skill |
 
@@ -67,15 +67,15 @@ As referências em [`references/`](references/) fazem parte do trabalho:
   exemplos de antes e depois, as ressalvas para não marcar falso positivo e
   os sinais de voz que devem sobreviver. Leitura obrigatória antes de editar.
 - [`avaliacao.md`](references/avaliacao.md) valida fidelidade, voz, clareza,
-  escopo e entrega conforme o modo. Inclui vinte e quatro casos de regressão para revisar
+  escopo e entrega conforme o modo. Inclui 32 casos de regressão para revisar
   a skill. Confira os critérios aplicáveis antes de entregar.
 - [`exemplos.md`](references/exemplos.md) traz entradas e saídas completas
   nos modos editar, reescrever e detectar. Consulta opcional.
 - [`livros/`](references/livros/) reúne oito obras de autores brasileiros com regras
   adaptadas à prosa atual. Consulta opcional após `padroes-ptbr.md`.
-- [`fontes-modernas/`](references/fontes-modernas/) reúne onze fichas de linguagem
-  simples, UX writing, imprensa e três livros com ficha só da editora/autor. Consulta
-  opcional após `padroes-ptbr.md`.
+- [`fontes-modernas/`](references/fontes-modernas/README.md) reúne 19 fichas. Consulte
+  pelo tipo de dúvida: como encurtar uma manchete sem ampliar a amostra, por
+  exemplo, ou como distinguir a espera na fila do prazo total de um serviço.
 
 A regra principal é simples: especificidade deve vir do original ou do
 contexto fornecido pelo usuário. Se faltar um detalhe, preserve uma versão
@@ -139,7 +139,18 @@ Oito fichas em [`references/livros/`](references/livros/), com citações confer
 
 ### Fontes modernas
 
-Onze fichas em [`references/fontes-modernas/`](references/fontes-modernas/), conferidas em 15/11/2026. Índice em [`references/fontes-modernas/README.md`](references/fontes-modernas/README.md):
+O [índice por dúvida](references/fontes-modernas/README.md) reúne 19 fichas. As oito novas se baseiam em textos integrais de acesso público consultados em 27/12/2026. [SOURCES.md](SOURCES.md) distingue as licenças abertas dos casos com restrições ou sem permissão específica identificada.
+
+- [Títulos e navegação](references/fontes-modernas/scielo-titulos-e-navegacao.md) (Grupo SciELO Acessibilidade, 2024)
+- [Texto alternativo](references/fontes-modernas/ifrs-texto-alternativo.md) (Anderson Dall Agnol, 2022)
+- [Títulos de pesquisas](references/fontes-modernas/zilioli-titulos-de-pesquisa.md) (Estevão Zilioli, 2021)
+- [Associação e causa](references/fontes-modernas/escola-de-dados-correlacao.md) (Adriano Belisario e Anicely Santos, 2021)
+- [Revisão de projeções](references/fontes-modernas/ipea-revisao-de-projecoes.md) (Estêvão Kopschitz Xavier Bastos e Caio Rodrigues Gomes Leite, 2026)
+- [Etapas e prazos](references/fontes-modernas/govbr-etapas-e-prazos.md) (Portal Gov.br, 2019, atualização de 2024)
+- [Notas de correção](references/fontes-modernas/nucleo-notas-de-correcao.md) (Equipe Núcleo, 2024)
+- [Revisão e voz](references/fontes-modernas/ghedin-revisao-e-voz.md) (Rodrigo Ghedin, 2026)
+
+As onze anteriores foram consultadas em 15/11/2026. As três fichas de livros usam só as apresentações da editora ou do autor:
 
 - [UX writing e linguagem simples](references/fontes-modernas/destro-ux-writing-linguagem-simples.md) (Paloma Destro, 2023)
 - [Linguagem simples](references/fontes-modernas/carvalho-tipo-aquilo-linguagem-simples.md) (Cadu Carvalho, 2024)

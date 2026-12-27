@@ -1,6 +1,23 @@
 # Fontes modernas
 
-Fichas de blogs, newsletters, guias públicos, livros contemporâneos e textos de imprensa brasileira (2019 em diante), com sínteses e exemplos Antes/Depois em pt-BR atual — não trechos das obras. Três fichas de livro baseiam-se apenas na apresentação da editora ou do autor, não na leitura integral.
+Consulte apenas a ficha que resolve a dúvida, depois de ler [os padrões](../padroes-ptbr.md). Não é preciso abrir os originais para editar. As regras são aplicações da skill; os pares Antes/Depois são exemplos próprios, não trechos das fontes. Para URLs, datas e direitos, veja [SOURCES.md](../../SOURCES.md).
+
+## Oito textos de acesso público integral
+
+| Dúvida de edição | Ficha | Autoria |
+| --- | --- | --- |
+| A trilha e o título repetem o nome da seção. Corto um deles? | [Títulos e navegação](scielo-titulos-e-navegacao.md) | Grupo SciELO Acessibilidade |
+| O que precisa continuar compreensível sem a imagem? | [Texto alternativo](ifrs-texto-alternativo.md) | Anderson Dall Agnol |
+| A manchete sugere um julgamento que o número não traz? | [Títulos de pesquisas](zilioli-titulos-de-pesquisa.md) | Estevão Zilioli |
+| Posso trocar “está associado a” por um verbo de causa? | [Associação e causa](escola-de-dados-correlacao.md) | Adriano Belisario e Anicely Santos |
+| Mudou a taxa ou a previsão da taxa? | [Revisão de projeções](ipea-revisao-de-projecoes.md) | Estêvão Kopschitz Xavier Bastos e Caio Rodrigues Gomes Leite |
+| A quem se aplica a exigência? Qual prazo vale para cada etapa? | [Etapas e prazos](govbr-etapas-e-prazos.md) | Portal Gov.br |
+| A nota de correção é um comentário de bastidor ou parte da notícia? | [Notas de correção](nucleo-notas-de-correcao.md) | Equipe Núcleo |
+| O pedido autoriza mudar o ritmo ou só corrigir a grafia? | [Revisão e voz](ghedin-revisao-e-voz.md) | Rodrigo Ghedin |
+
+## Onze fichas anteriores
+
+Imprensa, guias, UX writing e livros. As três fichas de livros se limitam à apresentação da editora ou do autor.
 
 | Arquivo | Autor | Foco da extração |
 | --- | --- | --- |
@@ -16,4 +33,4 @@ Fichas de blogs, newsletters, guias públicos, livros contemporâneos e textos d
 | [roedel-meia-palavra.md](roedel-meia-palavra.md) | Patricia Roedel | Linguagem simples, substantivação, abertura |
 | [rodrigues-cliches-da-lingua.md](rodrigues-cliches-da-lingua.md) | Sérgio Rodrigues | Clichês e modismos corporativos |
 
-Consulta opcional após [`padroes-ptbr.md`](../padroes-ptbr.md) e, para bases clássicas, [`references/livros/`](../livros/). Apenas autores brasileiros em português brasileiro.
+Para as bases clássicas, veja o [índice de livros do Domínio Público](../livros/README.md).
